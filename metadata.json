@@ -1,0 +1,6 @@
+{
+  "name": "DreamerAI",
+  "description": "Assistente operativo avanzato per il controllo del dispositivo, ragionamento e tool calling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
